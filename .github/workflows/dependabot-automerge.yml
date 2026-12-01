@@ -24,7 +24,7 @@ jobs:
     steps:
       - name: Fetch Dependabot metadata
         id: meta
-        uses: dependabot/fetch-metadata@v2
+        uses: dependabot/fetch-metadata@v3
       - name: Auto merge dependency update
         # With skip-major on, a major bump is left for a human (the PR still exists);
         # anything non-major auto-merges. With skip-major off, everything auto-merges.
